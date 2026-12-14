@@ -1,0 +1,129 @@
+<div style="
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 0;
+  justify-content: center;
+  align-items: stretch;
+  padding: 32px 20px;
+  background: #263FFF;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  box-sizing: border-box;
+">
+
+  <!-- Valencia Home Theater Seating -->
+  <div style="
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-sizing: border-box;
+  ">
+    <h3 style="margin: 0 0 14px; min-height: 2.6rem; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; font-weight: 700; text-align: center; color: #8b0000; letter-spacing: 0.3px;">
+      Valencia Home Theater Seating
+    </h3>
+    <img
+      src="Valencia Home Theater Seating.png"
+      alt="Valencia Home Theater Seating"
+      style="width: 100%; height: 384px; object-fit: contain; border-radius: 8px; display: block;"
+    />
+    <hr style="width: 100%; border: none; border-top: 1px solid rgba(139, 0, 0, 0.4); margin: 16px 0 0;">
+  </div>
+
+  <!-- Atari Stool -->
+  <div style="
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-sizing: border-box;
+  ">
+    <h3 style="margin: 0 0 14px; min-height: 2.6rem; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; font-weight: 700; text-align: center; color: #8b0000; letter-spacing: 0.3px;">
+      Atari Stool
+    </h3>
+    <img
+      src="atari.jpg"
+      alt="atari.jpg"
+      style="width: 100%; height: 384px; object-fit: contain; border-radius: 8px; display: block;"
+    />
+    <hr style="width: 100%; border: none; border-top: 1px solid rgba(139, 0, 0, 0.4); margin: 16px 0 0;">
+  </div>
+
+  <!-- Ms. Pac-Man Stool -->
+  <div style="
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-sizing: border-box;
+  ">
+    <h3 style="margin: 0 0 14px; min-height: 2.6rem; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; font-weight: 700; text-align: center; color: #8b0000; letter-spacing: 0.3px;">
+      Ms. Pac-Man Stool
+    </h3>
+    <img
+      src="msp.jpg"
+      alt="msp.jpg"
+      style="width: 100%; height: 384px; object-fit: contain; border-radius: 8px; display: block;"
+    />
+    <hr style="width: 100%; border: none; border-top: 1px solid rgba(139, 0, 0, 0.4); margin: 16px 0 0;">
+  </div>
+
+
+  <h2 style="
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 0;
+    padding: 4px 12px 10px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #8b0000;
+    background: #263FFF;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: clamp(0.9rem, 1.8vw, 1.35rem);
+    line-height: 1.25;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: block;
+    visibility: visible;
+  ">
+    Barstool Seat Covers by Shannon
+  </h2>
+
+</div>
+
+
+
+
+<style>
+  @media (max-width: 800px) {
+    /* Keep all three images in one row on medium screens when space permits. */
+    div[style*="grid-template-columns: repeat(3"] {
+      gap: 12px !important;
+      padding: 20px 10px !important;
+    }
+  }
+
+  @media (max-width: 600px) {
+    div[style*="grid-template-columns: repeat(3"] {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
